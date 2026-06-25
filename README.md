@@ -15,6 +15,8 @@ Portfólio pessoal moderno, responsivo e com tema dark — o cartão de visitas 
   <a href="https://samuelf27.github.io/portfolio/"><b>🔗 Ver ao vivo</b></a>
 </p>
 
+<p align="center"><img src="https://raw.githubusercontent.com/Samuelf27/portfolio/main/preview.png" alt="Preview do projeto" width="760" /></p>
+
 ---
 
 ## ✨ Destaques
