@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Samuel Ferreira — Desenvolvedor Full-Stack (Next.js, TypeScript, React, Node.js)." />
+  <title>Samuel Ferreira — Desenvolvedor Full-Stack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Fundo animado -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__logo">&lt;SF/&gt;</a>
+    <nav class="nav__links">
+      <a href="#sobre">Sobre</a>
+      <a href="#stack">Stack</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menu">☰</button>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__content">
+        <p class="hero__hi">👋 Olá, eu sou</p>
+        <h1 class="hero__name">Samuel Ferreira</h1>
+        <h2 class="hero__role">
+          <span id="typed"></span><span class="cursor">|</span>
+        </h2>
+        <p class="hero__desc">
+          Construindo aplicações web modernas — do código ao deploy.
+          Apaixonado por transformar ideias em produtos reais com
+          <strong>Next.js</strong>, <strong>TypeScript</strong> e <strong>Node.js</strong>.
+        </p>
+        <div class="hero__cta">
+          <a href="#projetos" class="btn btn--primary">Ver projetos</a>
+          <a href="#contato" class="btn btn--ghost">Entrar em contato</a>
+        </div>
+        <div class="hero__socials">
+          <a href="https://github.com/Samuelf27" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+          <a href="https://www.linkedin.com/in/samuel-ferreira27/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+          <a href="https://sfncreative.tech/" target="_blank" rel="noopener" aria-label="SFN Creative">sfncreative.tech</a>
+        </div>
+      </div>
+      <div class="hero__card">
+        <div class="code-window">
+          <div class="code-window__bar">
+            <span></span><span></span><span></span>
+          </div>
+          <pre class="code-window__body"><code><span class="c-kw">const</span> <span class="c-var">dev</span> = {
+  <span class="c-prop">nome</span>: <span class="c-str">'Samuel Ferreira'</span>,
+  <span class="c-prop">cargo</span>: <span class="c-str">'Full-Stack Dev'</span>,
+  <span class="c-prop">local</span>: <span class="c-str">'São Paulo, BR'</span>,
+  <span class="c-prop">stack</span>: [<span class="c-str">'Next.js'</span>, <span class="c-str">'React'</span>,
+           <span class="c-str">'Node.js'</span>, <span class="c-str">'TS'</span>],
+  <span class="c-prop">focado</span>: <span class="c-bool">true</span>,
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="section" id="sobre">
+      <div class="section__head">
+        <span class="section__index">01.</span>
+        <h2 class="section__title">Sobre mim</h2>
+      </div>
+      <div class="about">
+        <p>
+          Sou <strong>Desenvolvedor Full-Stack</strong> e construo aplicações web em produção.
+          No dia a dia trabalho com <strong>Next.js, TypeScript, React, Node.js e Supabase</strong>,
+          e tenho um background sólido em <strong>análise de dados</strong> com Python, SQL e Power BI.
+        </p>
+        <p>
+          Atualmente curso <strong>Engenharia de Software</strong> (Estácio) e sou formado em
+          <strong>Análise e Desenvolvimento de Sistemas</strong> pela FIAP. Estou em busca da próxima
+          etapa como <strong>Desenvolvedor Júnior</strong>, somando código limpo a senso de produto.
+        </p>
+        <div class="about__stats">
+          <div class="stat"><span class="stat__num">20+</span><span class="stat__label">Projetos no GitHub</span></div>
+          <div class="stat"><span class="stat__num">2</span><span class="stat__label">Sites em produção</span></div>
+          <div class="stat"><span class="stat__num">∞</span><span class="stat__label">Vontade de aprender</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stack -->
+    <section class="section" id="stack">
+      <div class="section__head">
+        <span class="section__index">02.</span>
+        <h2 class="section__title">Stack & Ferramentas</h2>
+      </div>
+      <div class="stack-grid" id="stackGrid"></div>
+    </section>
+
+    <!-- Projetos -->
+    <section class="section" id="projetos">
+      <div class="section__head">
+        <span class="section__index">03.</span>
+        <h2 class="section__title">Projetos em destaque</h2>
+      </div>
+      <div class="projects" id="projects"></div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section section--contact" id="contato">
+      <div class="section__head section__head--center">
+        <span class="section__index">04.</span>
+        <h2 class="section__title">Vamos conversar?</h2>
+      </div>
+      <p class="contact__text">
+        Estou aberto a oportunidades e novos projetos. Se quiser trocar uma ideia,
+        é só chamar — respondo rápido.
+      </p>
+      <a href="mailto:samuel_f27@outlook.com" class="btn btn--primary btn--lg">samuel_f27@outlook.com</a>
+      <div class="contact__socials">
+        <a href="https://github.com/Samuelf27" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/samuel-ferreira27/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://instagram.com/samuuka_zs" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Feito com 💜 por <strong>Samuel Ferreira</strong> · © <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
