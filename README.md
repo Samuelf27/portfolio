@@ -21,12 +21,12 @@ Portfólio pessoal moderno, responsivo e com tema dark — o cartão de visitas 
 
 ## ✨ Destaques
 
-- 🎨 Tema dark com grid animado, *glow* e gradientes
+- 🎨 Tema dark com grid sutil, *glow* e gradientes
 - ⌨️ Efeito de digitação no hero
 - 🪟 Janela de código animada (flutuante)
 - 📜 Animações de *reveal* ao rolar a página (IntersectionObserver)
-- 📱 Totalmente responsivo (desktop, tablet e mobile)
-- ⚡ 100% estático, sem dependências — carrega instantâneo
+- 📱 Layout responsivo (adapta-se a desktop e mobile)
+- ⚡ 100% estático, sem dependências de build/framework — carrega instantâneo
 
 ## 🛠️ Tecnologias
 
@@ -47,6 +47,10 @@ git clone https://github.com/Samuelf27/portfolio.git
 cd portfolio
 # abra index.html no navegador (ou use Live Server)
 ```
+
+## 📄 Licença
+
+MIT — veja o arquivo [LICENSE](LICENSE).
 
 ## 👤 Autor
 
